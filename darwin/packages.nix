@@ -10,7 +10,6 @@ let
 in
 {
   environment.systemPackages = with pkgs; [
-    awscli2
     git
     gh
     mise
@@ -23,7 +22,6 @@ in
     wezterm
     elan
     kubectx
-    k9s
     darwinctl
   ];
 }

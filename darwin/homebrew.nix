@@ -2,6 +2,10 @@
 {
   homebrew = {
     enable = true;
+    brews = [
+      "awscli"
+      "k9s"
+    ];
     casks = [
       "1password"
       "1password-cli"
